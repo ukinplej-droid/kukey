@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KuKey — конфигуратор клавиатур</title>
+  <link rel="icon" href="img/mark.png">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar"><div class="wrap">
+    <span>Ставрополь</span>
+    <nav><a href="#">Доставка</a><a href="#">Оплата</a><a href="#">Гарантия</a><a href="#">Контакты</a></nav>
+  </div></div>
+
+  <header><div class="wrap head">
+    <a class="logo" href="index.html" aria-label="KuKey — на главную"><img src="img/mark.png" alt=""><img src="img/word.png" alt="KuKey"></a>
+    <button class="btn" id="catalogBtn" aria-expanded="false" aria-controls="catalog">☰ Каталог</button>
+    <input id="search" type="search" placeholder="Поиск по готовым сборкам" aria-label="Поиск по готовым сборкам">
+    <a class="link" href="configurator.html">Конфигуратор</a>
+    <div class="cart">Корзина <b id="cartCount">0</b><span id="cartSum">0 ₽</span></div>
+  </div>
+    <div id="catalog" hidden><div class="wrap"><div class="panel">
+      <div id="catTabs"></div>
+      <div id="catBody"></div>
+    </div></div></div>
+  </header>
+  <div id="shade" hidden></div>
+
+  <main class="wrap">
+    <div class="top">
+      <aside id="menu">
+        <a href="configurator.html">Конфигуратор</a>
+        <a href="#builds">Готовые клавиатуры</a>
+        <a href="#parts">Корпуса</a>
+        <a href="#parts">Платы (PCB)</a>
+        <a href="#parts">Переключатели</a>
+        <a href="#parts">Кейкапы</a>
+        <a href="#parts">Стабилизаторы</a>
+        <a href="#parts">Кабели</a>
+      </aside>
+      <section class="banner hero">
+        <div>
+          <span class="tag">Новинка · Galaxy Black</span>
+          <h1>Клавиатура, собранная под тебя</h1>
+          <p>Выбери размер, корпус, кейкапы и переключатели — результат видно сразу, в 2D и 3D. Или возьми готовую сборку.</p>
+          <div class="cta">
+            <a class="btn" href="configurator.html">Собрать свою</a>
+            <a class="btn ghost" href="#builds">Готовые сборки</a>
+          </div>
+        </div>
+        <div class="heroimg"><div class="mini" id="heroBoard" style="--c:#1d1d1f;--k:#f4f4f1;--n:12" aria-hidden="true"></div></div>
+      </section>
+    </div>
+
+    <h2 id="parts">Из чего собираем</h2>
+    <div class="tiles">
+      <div><b>Корпуса</b><span>пластик и алюминий</span></div>
+      <div><b>Переключатели</b><span>линейные, тактильные, кликающие</span></div>
+      <div><b>Кейкапы</b><span>наборы разных цветов</span></div>
+      <div><b>Платы</b><span>с заменой свитчей без пайки</span></div>
+    </div>
+
+    <h2 id="builds">Готовые сборки</h2>
+    <div class="cards" id="cards"></div>
+    <p id="empty" hidden>Ничего не нашлось. Попробуйте другое название.</p>
+
+    <section class="promo" aria-labelledby="galaxyTitle">
+      <div class="mini" id="galaxyBoard" style="--c:#1d1d1f;--n:14" aria-hidden="true"></div>
+      <div>
+        <span class="tag">Новая расцветка</span>
+        <h2 id="galaxyTitle">Galaxy Black</h2>
+        <p>Тёмные кейкапы с блёстками, как звёздная пыль: переливаются и мерцают. Попробуй расцветку на своей клавиатуре в конфигураторе.</p>
+        <a class="btn" href="configurator.html?caps=galaxy">Примерить Galaxy Black</a>
+      </div>
+    </section>
+
+    <h2>Почему KuKey</h2>
+    <div class="tiles">
+      <div><b>Видно сразу</b><span>предпросмотр в 2D и в 3D, можно крутить</span></div>
+      <div><b>Свой набор</b><span>размер, цвета и свитчи под тебя</span></div>
+      <div><b>Без пайки</b><span>переключатели меняются руками</span></div>
+      <div><b>Готовые сборки</b><span>если не хочется выбирать самому</span></div>
+    </div>
+  </main>
+
+  <footer><div class="wrap"><img src="img/word.png" alt="KuKey"><span>Конфигуратор клавиатур</span></div></footer>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>

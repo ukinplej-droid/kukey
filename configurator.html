@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конфигуратор клавиатур — KuKey</title>
+  <link rel="icon" href="img/mark.png">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar"><div class="wrap">
+    <span>Ставрополь</span>
+    <nav><a href="#">Доставка</a><a href="#">Оплата</a><a href="#">Гарантия</a><a href="#">Контакты</a></nav>
+  </div></div>
+
+  <header><div class="wrap head">
+    <a class="logo" href="index.html" aria-label="KuKey — на главную"><img src="img/mark.png" alt=""><img src="img/word.png" alt="KuKey"></a>
+    <button class="btn" id="catalogBtn" aria-expanded="false" aria-controls="catalog">☰ Каталог</button>
+    <input id="search" type="search" placeholder="Поиск по готовым сборкам" aria-label="Поиск по готовым сборкам">
+    <a class="link" href="configurator.html">Конфигуратор</a>
+    <div class="cart">Корзина <b id="cartCount">0</b><span id="cartSum">0 ₽</span></div>
+  </div>
+    <div id="catalog" hidden><div class="wrap"><div class="panel">
+      <div id="catTabs"></div>
+      <div id="catBody"></div>
+    </div></div></div>
+  </header>
+  <div id="shade" hidden></div>
+
+  <main class="wrap">
+    <div class="top">
+      <aside id="menu">
+        <a href="configurator.html" aria-current="page">Конфигуратор</a>
+        <a href="index.html#builds">Готовые клавиатуры</a>
+        <a href="index.html#parts">Корпуса</a>
+        <a href="index.html#parts">Платы (PCB)</a>
+        <a href="index.html#parts">Переключатели</a>
+        <a href="index.html#parts">Кейкапы</a>
+        <a href="index.html#parts">Стабилизаторы</a>
+        <a href="index.html#parts">Кабели</a>
+      </aside>
+      <section class="banner" id="config">
+        <div>
+          <h1>Собери клавиатуру под себя</h1>
+          <p>Выбери размер и цвета — результат виден сразу. Можно понажимать клавиши на своей клавиатуре.</p>
+        </div>
+        <div class="viewbar">
+          <div class="chips"><button type="button" id="view2d" aria-pressed="true">2D</button><button type="button" id="view3d" aria-pressed="false">3D</button></div>
+          <span id="hint" hidden>Крути мышью или пальцем. Двойной клик — сброс.</span>
+        </div>
+        <div class="stage" id="stage"><div id="keyboard" class="keyboard" aria-label="Предпросмотр клавиатуры"></div></div>
+        <div class="controls">
+          <fieldset><legend>Размер</legend><div id="sizes" class="chips"></div></fieldset>
+          <fieldset><legend>Корпус</legend><div id="cases" class="swatches"></div></fieldset>
+          <fieldset><legend>Кейкапы</legend><div id="caps" class="swatches"></div></fieldset>
+          <fieldset><legend>Переключатели</legend><div id="switches" class="chips"></div></fieldset>
+        </div>
+        <div class="total"><strong id="price"></strong><button class="btn" id="addConfig">В корзину</button></div>
+      </section>
+    </div>
+  </main>
+
+  <footer><div class="wrap"><img src="img/word.png" alt="KuKey"><span>Конфигуратор клавиатур</span></div></footer>
+  <div id="toast" role="status"></div>
+  <script src="script.js"></script>
+  <script src="configurator.js"></script>
+</body>
+</html>
